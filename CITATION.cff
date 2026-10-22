@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article once published; until then, cite this repository."
+title: "Development and internal validation of machine learning models to predict in-hospital mortality at admission to a level III neonatal intensive care unit"
+type: software
+authors:
+  - name: "Authors to be added"
+repository-code: "https://github.com/Rafaell85/nicu-mortality-ml"
+year: 2026
+license: MIT
+keywords:
+  - neonatal intensive care
+  - in-hospital mortality
+  - machine learning
+  - XGBoost
+  - logistic regression
+  - calibration
+  - decision curve analysis
+  - Brazil

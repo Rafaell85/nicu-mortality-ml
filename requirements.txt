@@ -1,0 +1,14 @@
+# Pinned environment used to generate the committed results (Python 3.13).
+# scikit-learn must stay at 1.8.0: the random-forest results change with 1.9.x (see README, "Note on scikit-learn").
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.8.0
+xgboost==3.4.1
+lightgbm==4.7.0
+optuna==5.0.0
+shap==0.54.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+openpyxl==3.1.5
+pillow==12.3.0

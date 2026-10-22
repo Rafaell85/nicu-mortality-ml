@@ -1,0 +1,140 @@
+  LR C=0.01 auroc=0.7791
+  LR C=0.03 auroc=0.7806
+  LR C=0.1 auroc=0.7827
+  LR C=0.3 auroc=0.7831
+  LR C=1 auroc=0.7826
+  LR C=3 auroc=0.7821
+  LR C=10 auroc=0.7820
+LR ok C=0.3 (1s)
+  XGB trial 1/30 auroc=0.7819 best=0.7819
+  XGB trial 2/30 auroc=0.7750 best=0.7819
+  XGB trial 3/30 auroc=0.7979 best=0.7979
+  XGB trial 4/30 auroc=0.7999 best=0.7999
+  XGB trial 5/30 auroc=0.7766 best=0.7999
+  XGB trial 6/30 auroc=0.8017 best=0.8017
+  XGB trial 7/30 auroc=0.7971 best=0.8017
+  XGB trial 8/30 auroc=0.7811 best=0.8017
+  XGB trial 9/30 auroc=0.8026 best=0.8026
+  XGB trial 10/30 auroc=0.7852 best=0.8026
+  XGB trial 11/30 auroc=0.8039 best=0.8039
+  XGB trial 12/30 auroc=0.7898 best=0.8039
+  XGB trial 13/30 auroc=0.8016 best=0.8039
+  XGB trial 14/30 auroc=0.8057 best=0.8057
+  XGB trial 15/30 auroc=0.7987 best=0.8057
+  XGB trial 16/30 auroc=0.8058 best=0.8058
+  XGB trial 17/30 auroc=0.8059 best=0.8059
+  XGB trial 18/30 auroc=0.8033 best=0.8059
+  XGB trial 19/30 auroc=0.8022 best=0.8059
+  XGB trial 20/30 auroc=0.8037 best=0.8059
+  XGB trial 21/30 auroc=0.8028 best=0.8059
+  XGB trial 22/30 auroc=0.8078 best=0.8078
+  XGB trial 23/30 auroc=0.8055 best=0.8078
+  XGB trial 24/30 auroc=0.8061 best=0.8078
+  XGB trial 25/30 auroc=0.8083 best=0.8083
+  XGB trial 26/30 auroc=0.8050 best=0.8083
+  XGB trial 27/30 auroc=0.8036 best=0.8083
+  XGB trial 28/30 auroc=0.8096 best=0.8096
+  XGB trial 29/30 auroc=0.8039 best=0.8096
+  XGB trial 30/30 auroc=0.8047 best=0.8096
+XGB ok {'n_estimators': 300, 'max_depth': 3, 'learning_rate': 0.010095122512591849, 'subsample': 0.9070811647046457, 'colsample_bytree': 0.7414856929180114, 'reg_lambda': 1.462626413146757, 'min_child_weight': 7} cv=0.8096 (14s)
+  LGBM trial 1/30 auroc=0.7829 best=0.7829
+  LGBM trial 2/30 auroc=0.7664 best=0.7829
+  LGBM trial 3/30 auroc=0.7997 best=0.7997
+  LGBM trial 4/30 auroc=0.7811 best=0.7997
+  LGBM trial 5/30 auroc=0.7808 best=0.7997
+  LGBM trial 6/30 auroc=0.7704 best=0.7997
+  LGBM trial 7/30 auroc=0.7663 best=0.7997
+  LGBM trial 8/30 auroc=0.8136 best=0.8136
+  LGBM trial 9/30 auroc=0.7810 best=0.8136
+  LGBM trial 10/30 auroc=0.7735 best=0.8136
+  LGBM trial 11/30 auroc=0.8071 best=0.8136
+  LGBM trial 12/30 auroc=0.8063 best=0.8136
+  LGBM trial 13/30 auroc=0.8026 best=0.8136
+  LGBM trial 14/30 auroc=0.8033 best=0.8136
+  LGBM trial 15/30 auroc=0.8129 best=0.8136
+  LGBM trial 16/30 auroc=0.7920 best=0.8136
+  LGBM trial 17/30 auroc=0.8037 best=0.8136
+  LGBM trial 18/30 auroc=0.8078 best=0.8136
+  LGBM trial 19/30 auroc=0.8045 best=0.8136
+  LGBM trial 20/30 auroc=0.8041 best=0.8136
+  LGBM trial 21/30 auroc=0.8103 best=0.8136
+  LGBM trial 22/30 auroc=0.8136 best=0.8136
+  LGBM trial 23/30 auroc=0.8042 best=0.8136
+  LGBM trial 24/30 auroc=0.8090 best=0.8136
+  LGBM trial 25/30 auroc=0.8027 best=0.8136
+  LGBM trial 26/30 auroc=0.8095 best=0.8136
+  LGBM trial 27/30 auroc=0.8070 best=0.8136
+  LGBM trial 28/30 auroc=0.8105 best=0.8136
+  LGBM trial 29/30 auroc=0.8128 best=0.8136
+  LGBM trial 30/30 auroc=0.8152 best=0.8152
+LGBM ok {'n_estimators': 200, 'num_leaves': 19, 'max_depth': 2, 'learning_rate': 0.020640078824375543, 'subsample': 0.7456211504347532, 'colsample_bytree': 0.7233686843780442, 'reg_lambda': 0.921404716309393, 'min_child_samples': 6} cv=0.8152 (23s)
+  RF trial 1/30 auroc=0.7856 best=0.7856
+  RF trial 2/30 auroc=0.7834 best=0.7856
+  RF trial 3/30 auroc=0.7858 best=0.7858
+  RF trial 4/30 auroc=0.7905 best=0.7905
+  RF trial 5/30 auroc=0.7866 best=0.7905
+  RF trial 6/30 auroc=0.7899 best=0.7905
+  RF trial 7/30 auroc=0.7874 best=0.7905
+RF retomando: 0 trials completos
+  RF trial 1/30 best=0.7856 (4s)
+  RF trial 2/30 best=0.7856 (6s)
+  RF trial 3/30 best=0.7858 (14s)
+  RF trial 4/30 best=0.7905 (21s)
+  RF trial 5/30 best=0.7905 (24s)
+  RF trial 6/30 best=0.7905 (30s)
+  RF trial 7/30 best=0.7905 (35s)
+  RF trial 8/30 best=0.7905 (38s)
+  RF trial 9/30 best=0.7905 (41s)
+  RF trial 10/30 best=0.7905 (44s)
+  RF trial 11/30 best=0.7905 (52s)
+  RF trial 12/30 best=0.7929 (58s)
+  RF trial 13/30 best=0.7945 (64s)
+  RF trial 14/30 best=0.7967 (70s)
+  RF trial 15/30 best=0.7967 (75s)
+  RF trial 16/30 best=0.7967 (81s)
+  RF trial 17/30 best=0.7967 (85s)
+  RF trial 18/30 best=0.7967 (91s)
+  RF trial 19/30 best=0.7967 (98s)
+  RF trial 20/30 best=0.7967 (103s)
+  RF trial 21/30 best=0.7967 (110s)
+  RF trial 22/30 best=0.7967 (117s)
+  RF trial 23/30 best=0.7967 (123s)
+  RF trial 24/30 best=0.7967 (129s)
+  RF trial 25/30 best=0.7967 (135s)
+  RF trial 26/30 best=0.7967 (141s)
+  RF trial 27/30 best=0.7967 (147s)
+  RF trial 28/30 best=0.7967 (154s)
+  RF trial 29/30 best=0.7967 (161s)
+  RF trial 30/30 best=0.7967 (167s)
+RF ok {'n_estimators': 500, 'max_depth': 8, 'min_samples_leaf': 1, 'max_features': 0.32167112741119036} cv=0.7967
+FIM
+  XGB trial 1/30 auroc=0.7939 best=0.7939
+  XGB trial 2/30 auroc=0.7760 best=0.7939
+  XGB trial 3/30 auroc=0.8004 best=0.8004
+  XGB trial 4/30 auroc=0.8017 best=0.8017
+  XGB trial 5/30 auroc=0.7804 best=0.8017
+  XGB trial 6/30 auroc=0.8021 best=0.8021
+  XGB trial 7/30 auroc=0.8066 best=0.8066
+  XGB trial 8/30 auroc=0.7883 best=0.8066
+  XGB trial 9/30 auroc=0.8033 best=0.8066
+  XGB trial 10/30 auroc=0.7830 best=0.8066
+  XGB trial 11/30 auroc=0.8012 best=0.8066
+  XGB trial 12/30 auroc=0.7983 best=0.8066
+  XGB trial 13/30 auroc=0.8069 best=0.8069
+  XGB trial 14/30 auroc=0.8065 best=0.8069
+  XGB trial 15/30 auroc=0.8034 best=0.8069
+  XGB trial 16/30 auroc=0.8070 best=0.8070
+  XGB trial 17/30 auroc=0.8070 best=0.8070
+  XGB trial 18/30 auroc=0.8013 best=0.8070
+  XGB trial 19/30 auroc=0.8046 best=0.8070
+  XGB trial 20/30 auroc=0.8088 best=0.8088
+  XGB trial 21/30 auroc=0.8118 best=0.8118
+  XGB trial 22/30 auroc=0.8085 best=0.8118
+  XGB trial 23/30 auroc=0.8086 best=0.8118
+  XGB trial 24/30 auroc=0.8095 best=0.8118
+  XGB trial 25/30 auroc=0.8055 best=0.8118
+  XGB trial 26/30 auroc=0.8029 best=0.8118
+  XGB trial 27/30 auroc=0.8124 best=0.8124
+  XGB trial 28/30 auroc=0.8079 best=0.8124
+  XGB trial 29/30 auroc=0.8128 best=0.8128
+  XGB trial 30/30 auroc=0.8120 best=0.8128

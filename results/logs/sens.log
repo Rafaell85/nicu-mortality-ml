@@ -1,0 +1,6 @@
+Primário: XGB=0.806 LR=0.783
+Primário + intervenções: XGB=0.879 LR=0.839
+Primário + hemograma: XGB=0.977 LR=0.782
+Primário + intervenções e hemograma: XGB=0.977 LR=0.838
+hemograma: {'fez_n': 352, 'fez_obito': 3.4090909090909087, 'nao_n': 255, 'nao_obito': 82.74509803921568}
+FIM

@@ -1,0 +1,16 @@
+feature,rotulo,shap_abs_medio
+apgar_5min,Apgar 5º min,0.3590012
+peso_nascer_g,Peso ao nascer (g),0.3102416
+idade_gestacional_sem,Idade gestacional (sem),0.26692015
+procedencia_interior,Procedência do interior,0.24413295
+idade_materna_anos,Idade materna (anos),0.13508002
+num_gestacoes,Nº de gestações,0.12059795
+reanimacao_sala_parto,Reanimação em sala de parto,0.048310373
+tempo_ate_admissao_min,Tempo do nascimento à admissão (min),0.047707137
+num_consultas_prenatal,Consultas de pré-natal,0.04312494
+sexo_masculino,Sexo masculino,0.016230775
+parto_cesarea,Parto cesárea,0.016190587
+intercorrencia_gestacional,Intercorrência gestacional,0.0024190038
+num_abortos,Nº de abortos prévios,0.0
+gemelaridade,Gemelaridade,0.0
+nascimento_extra_hospitalar,Nascido fora de instituição,0.0

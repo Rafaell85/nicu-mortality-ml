@@ -1,0 +1,34 @@
+{
+ "tabela3": [
+  {
+   "conjunto": "Primário",
+   "n_features": 15,
+   "AUROC_XGB": 0.806,
+   "AUROC_LR": 0.783
+  },
+  {
+   "conjunto": "Primário + intervenções",
+   "n_features": 23,
+   "AUROC_XGB": 0.879,
+   "AUROC_LR": 0.839
+  },
+  {
+   "conjunto": "Primário + hemograma",
+   "n_features": 23,
+   "AUROC_XGB": 0.977,
+   "AUROC_LR": 0.782
+  },
+  {
+   "conjunto": "Primário + intervenções e hemograma",
+   "n_features": 31,
+   "AUROC_XGB": 0.977,
+   "AUROC_LR": 0.838
+  }
+ ],
+ "hemograma": {
+  "fez_n": 352,
+  "fez_obito": 3.4090909090909087,
+  "nao_n": 255,
+  "nao_obito": 82.74509803921568
+ }
+}

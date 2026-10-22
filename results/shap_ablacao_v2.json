@@ -1,0 +1,24 @@
+{
+ "nulos": [
+  "num_abortos",
+  "gemelaridade",
+  "nascimento_extra_hospitalar"
+ ],
+ "auc_full": 0.7994227994227994,
+ "auc_red": 0.7956709956709956,
+ "delta_ci": [
+  -0.022597254004576687,
+  0.012845292579274428
+ ],
+ "bp_red": {
+  "n_estimators": 200,
+  "max_depth": 3,
+  "learning_rate": 0.013609372958215899,
+  "subsample": 0.9661996235536954,
+  "colsample_bytree": 0.9371158895275773,
+  "reg_lambda": 0.032898066208729045,
+  "min_child_weight": 5
+ },
+ "cv_red": 0.8127635080120535,
+ "n_red": 12
+}

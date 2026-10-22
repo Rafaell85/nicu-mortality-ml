@@ -1,0 +1,45 @@
+{
+ "rho_gest_parto": 0.9287676473184309,
+ "rho_apgar1_5": 0.8653482282381827,
+ "rho_peso_ig": 0.7704681134406882,
+ "phi_fora_interior": 0.8957798082674329,
+ "tempo_min": 10,
+ "tempo_max": 131160,
+ "local_nasc": {
+  "1": 420,
+  "2": 166,
+  "3": 21
+ },
+ "localizacao": {
+  "1": 443,
+  "2": 163,
+  "3": 1
+ },
+ "diag_top": {
+  "codigo": 20,
+  "n": 213,
+  "obito_pct": 3.755868544600939,
+  "nome": "Desconforto respirat\u00f3rio precoce"
+ },
+ "ausentes_pct": {
+  "peso_nascer_g": 0.3,
+  "idade_gestacional_sem": 2.5,
+  "idade_materna_anos": 12.9,
+  "num_abortos": 0.2,
+  "num_consultas_prenatal": 22.6
+ },
+ "invariancia": {
+  "raw": {
+   "xgb": 0.8095643104765262,
+   "lr": 0.7834482049474116
+  },
+  "log": {
+   "xgb": 0.8095643104765262,
+   "lr": 0.7830964552223145
+  },
+  "yj": {
+   "xgb": 0.8095643104765262,
+   "lr": 0.7839166729621516
+  }
+ }
+}
