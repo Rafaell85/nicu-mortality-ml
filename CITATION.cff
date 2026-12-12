@@ -3,7 +3,24 @@ message: "If you use this code or these results, please cite the article once pu
 title: "Development and internal validation of machine learning models to predict in-hospital mortality at admission to a level III neonatal intensive care unit"
 type: software
 authors:
-  - name: "Authors to be added"
+  - family-names: "Menezes"
+    given-names: "Max Oliveira"
+    affiliation: "Health Sciences Graduate Program, Universidade Federal de Sergipe, Aracaju, Brazil"
+    orcid: "https://orcid.org/0000-0001-7660-4458"
+  - family-names: "Pereira"
+    given-names: "Rafaell Batista"
+    affiliation: "Health Sciences Graduate Program, Universidade Federal de Sergipe, Aracaju, Brazil"
+    orcid: "https://orcid.org/0000-0003-4358-4029"
+  - family-names: "Carvalho"
+    given-names: "Thialla Andrade"
+    affiliation: "Health Sciences Graduate Program, Universidade Federal de Sergipe, Aracaju, Brazil"
+  - family-names: "Tavares"
+    given-names: "Carolina Santos Souza"
+    affiliation: "Health Sciences Graduate Program, Universidade Federal de Sergipe, Aracaju, Brazil"
+  - family-names: "Martins-Filho"
+    given-names: "Paulo Ricardo Saquete"
+    affiliation: "Health Sciences Graduate Program, Universidade Federal de Sergipe, Aracaju, Brazil"
+    orcid: "https://orcid.org/0000-0001-8779-0727"
 repository-code: "https://github.com/Rafaell85/nicu-mortality-ml"
 year: 2026
 license: MIT
